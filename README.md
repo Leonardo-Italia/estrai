@@ -1,6 +1,8 @@
 # Estrai
 
-Estrai è una piccola app web per generare numeri casuali da più intervalli con un solo clic. Ogni gruppo ha i propri estremi inclusi, una quantità e regole per parità, ripetizioni e ordinamento. Puoi salvare le configurazioni e le serie estratte nel browser.
+**Estrai numeri casuali da più intervalli con un solo clic.** Scegli quanti numeri generare per ogni gruppo e imposta regole per parità, ripetizioni e ordinamento. Puoi salvare le configurazioni e le serie estratte nel browser.
+
+![Estrai in funzione: tre numeri da 1 a 100 e due dispari da 20 a 40, con la serie salvata.](docs/screenshot.png)
 
 Non richiede account, backend o dipendenze. I numeri sono generati nel browser tramite Web Crypto; lo storico resta sul dispositivo e non è sincronizzato. Se cancelli i dati del sito, perdi i salvataggi.
 
